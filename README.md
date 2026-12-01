@@ -220,6 +220,7 @@
 ## Tool
 
 ### Playground
+* [Mockatoo](https://mockatoo.globalunderdog.com/) - Hosted mock OAuth 2.0 / OIDC provider that imitates Google, Microsoft, GitHub, Apple and four other providers, for testing sign-in locally and in CI
 * [OAUTH.TOOLS](https://oauth.tools/) - Interactive OAuth/OIDC playground by Curity
 * [Google OAuth 2.0 Playground](https://developers.google.com/oauthplayground/)
 * [OIDC Playground](https://oidc-playground.compile7.org/)
