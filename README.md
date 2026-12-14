@@ -167,6 +167,7 @@
 * [Abblix OIDC Server](https://github.com/Abblix/Oidc.Server) - OpenID Certified OAuth 2.0 and OpenID Connect server library for ASP.NET Core (.NET)
 * [Pocket ID](https://github.com/pocket-id/pocket-id) - Simple, passkey-only OpenID Connect provider, OpenID Certified (Go)
 * [OpenAuth](https://github.com/anomalyco/openauth) - Universal, standards-based OAuth 2.0 auth provider by the OpenCode (SST) team, deployable standalone or embedded on Node.js, Bun, AWS Lambda, or Cloudflare Workers; in beta (TypeScript)
+* [Protext](https://github.com/FlicLabs/protext) - Reference OpenID Connect provider for the PROTEXT/0.1 draft protocol, which returns an item-level, user-consented `context` bundle alongside the `id_token`; implements authorization code + PKCE, RFC 7591 dynamic client registration and RFC 7009 revocation (TypeScript)
 
 ## Client Library
 
