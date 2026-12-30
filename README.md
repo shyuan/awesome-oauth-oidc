@@ -167,6 +167,7 @@
 * [Abblix OIDC Server](https://github.com/Abblix/Oidc.Server) - OpenID Certified OAuth 2.0 and OpenID Connect server library for ASP.NET Core (.NET)
 * [Pocket ID](https://github.com/pocket-id/pocket-id) - Simple, passkey-only OpenID Connect provider, OpenID Certified (Go)
 * [OpenAuth](https://github.com/anomalyco/openauth) - Universal, standards-based OAuth 2.0 auth provider by the OpenCode (SST) team, deployable standalone or embedded on Node.js, Bun, AWS Lambda, or Cloudflare Workers; in beta (TypeScript)
+* [gatehouse-issuer](https://github.com/nickgeorgeseo/gatehouse-issuer) - Self-hosted OAuth 2.0 authorization server for AI agents and MCP servers, federating sign-in to an existing OIDC provider; supports token exchange (RFC 8693), resource indicators (RFC 8707), PKCE and `private_key_jwt`, and issues short-lived ES256 JWTs validated offline via JWKS; early-stage (Python)
 
 ## Client Library
 
