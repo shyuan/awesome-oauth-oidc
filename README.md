@@ -226,6 +226,7 @@
 * [OIDC Debugger](https://oidcdebugger.com/) - Web-based tool for testing OIDC authorization requests
 * [OpenID Connect Conformance Suite](https://openid.net/certification/about-conformance-suite/) - Official OIDC provider conformance test suite
 * [IAMDevBox PKCE Generator](https://www.iamdevbox.com/tools/pkce-generator/) - Online PKCE code_verifier and code_challenge generator with S256/plain support
+* [Mockatoo](https://mockatoo.globalunderdog.com/) - Hosted mock OAuth 2.0 / OIDC provider that imitates Google, Microsoft, GitHub, Apple and four other providers, for testing sign-in locally and in CI
 
 ### JWT
 * [jwt.io](https://jwt.io/) - JWT debugger and library directory by Auth0
