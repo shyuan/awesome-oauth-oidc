@@ -24,6 +24,7 @@
 * [OpenID Connect Explained by Connect2id](https://connect2id.com/learn/openid-connect)
 * [Connect2id Learn Portal](https://connect2id.com/learn)
 * [OpenID Certification](https://openid.net/certification/)
+* [oauth.tw（台灣正體中文）](https://oauth.tw/)
 
 ## Specification
 
